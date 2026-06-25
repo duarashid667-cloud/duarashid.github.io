@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | DUA RASHID — Digital Marketer &amp; Shopify Expert</title>
+  <meta name="description" content="Learn more about Dua Rashid, a premium Digital Marketer, Shopify Designer, and AI Automation Specialist. Read her career journey, skillset, and vision." />
+  <meta name="keywords" content="About Dua Rashid, Digital Marketer Pakistan, Shopify Designer, Web Designer, AI Automation Specialist" />
+  <meta name="author" content="Dua Rashid" />
+  <link rel="canonical" href="https://duarashid.dev/about.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duarashid.dev/about.html" />
+  <meta property="og:title" content="About Me | DUA RASHID — Digital Marketer &amp; Shopify Expert" />
+  <meta property="og:description" content="Premium Digital Marketing, Shopify Design &amp; AI Automation services by Dua Rashid." />
+  <meta property="og:image" content="https://duarashid.dev/assets/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    /* PAGE SPECIFIC COMPONENT STYLES */
+    
+    /* Career Timeline Styles */
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 40px auto 0;
+      padding: 20px 0;
+    }
+    
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 31px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--border);
+    }
+    
+    .timeline-item {
+      position: relative;
+      margin-bottom: 40px;
+      padding-left: 80px;
+    }
+    
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+    
+    .timeline-dot {
+      position: absolute;
+      left: 20px;
+      top: 6px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--bg-2);
+      border: 3px solid var(--primary);
+      box-shadow: 0 0 10px rgba(108,99,255,0.4);
+      z-index: 2;
+      transition: all 0.3s ease;
+    }
+    
+    .timeline-item:hover .timeline-dot {
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 0 15px rgba(0,212,255,0.6);
+      transform: scale(1.2);
+    }
+    
+    .timeline-content {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--r-lg);
+      padding: 28px;
+      backdrop-filter: blur(20px);
+      transition: all var(--t-med);
+    }
+    
+    .timeline-content:hover {
+      border-color: rgba(108,99,255,0.3);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    
+    .timeline-date {
+      font-size: var(--fs-xs);
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+    
+    .timeline-title {
+      font-family: var(--font-main);
+      font-size: var(--fs-lg);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    
+    .timeline-company {
+      font-size: var(--fs-sm);
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    
+    .timeline-desc {
+      font-size: var(--fs-sm);
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* Skills Progress Bars */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 40px;
+    }
+    
+    @media (max-width: 768px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+    
+    .skill-item {
+      margin-bottom: 8px;
+    }
+    
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    
+    .skill-name {
+      font-weight: 600;
+      font-size: var(--fs-sm);
+      color: var(--text);
+    }
+    
+    .skill-pct {
+      font-family: var(--font-main);
+      font-size: var(--fs-xs);
+      font-weight: 700;
+      color: var(--primary-light);
+    }
+    
+    .skill-bar {
+      height: 8px;
+      background: var(--bg-3);
+      border-radius: var(--r-full);
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .skill-fill {
+      height: 100%;
+      background: var(--grad-primary);
+      border-radius: var(--r-full);
+      width: 0;
+      transition: width 1.5s cubic-bezier(0.1, 0.8, 0.2, 1);
+    }
+
+    /* Mission / Vision Cards */
+    .mission-vision-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 48px;
+    }
+    
+    @media (max-width: 768px) {
+      .mission-vision-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+    
+    .mv-card {
+      background: var(--surface);
+      border: 1px solid var(--border-light);
+      border-radius: var(--r-xl);
+      padding: 40px;
+      backdrop-filter: blur(20px);
+      transition: all var(--t-med);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .mv-card:hover {
+      border-color: rgba(108,99,255,0.3);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .mv-icon {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 24px;
+      display: inline-block;
+    }
+    
+    .mv-title {
+      font-family: var(--font-main);
+      font-size: var(--fs-xl);
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+    
+    .mv-desc {
+      color: var(--text-muted);
+      font-size: var(--fs-sm);
+      line-height: 1.8;
+    }
+
+    /* Certificates Grid */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+    
+    @media (max-width: 1024px) {
+      .certs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .certs-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-logo">DR</div>
+  <p class="loader-text">Loading Experience</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Dua Rashid Home">
+        <div class="logo-mark" aria-hidden="true">DR</div>
+        <div>
+          <div class="logo-name">Dua Rashid</div>
+          <div class="logo-title">Digital Expert</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link active">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="book-a-call.html" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link active">About</a>
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="testimonials.html" class="nav-link">Testimonials</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="book-a-call.html" class="btn btn-primary btn-lg btn-magnetic mt-6">Book a Call</a>
+</nav>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="floating-blob blob-1" aria-hidden="true"></div>
+  <div class="floating-blob blob-2" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-breadcrumb" data-reveal="fade">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> About Me
+    </div>
+    <h1 class="display-lg" id="page-hero-title" data-reveal="fade" data-delay="100">
+      About <span class="gradient-text">Dua Rashid</span>
+    </h1>
+    <p class="section-subtitle" style="margin:20px auto 0;max-width:600px;" data-reveal="fade" data-delay="200">
+      Passionate Digital Marketer, Shopify Designer, and AI Automation Specialist committed to transforming ideas into high-converting digital realities.
+    </p>
+  </div>
+</section>
+
+<!-- INTRO SECTION -->
+<section class="section" aria-labelledby="intro-heading">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:60px;align-items:center;">
+      <!-- Left Column: Biography -->
+      <div data-reveal="fade-right">
+        <h2 id="intro-heading" style="font-family:var(--font-main);font-weight:900;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.2;margin-bottom:24px;">
+          Empowering Businesses to <span class="gradient-text">Scale Dynamically</span>
+        </h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;">
+          <span class="tag">Digital Marketer</span>
+          <span class="tag">Shopify Store Designer</span>
+          <span class="tag">Web Designer</span>
+          <span class="tag">AI Automation Specialist</span>
+        </div>
+        <p style="font-size:var(--fs-base);color:var(--text-soft);line-height:1.8;margin-bottom:20px;">
+          Hi, I'm Dua Rashid — a passionate Digital Marketer, Shopify Store Designer, Web Designer, and AI Automation Specialist based in Pakistan. With 3+ years of experience helping businesses scale online, I've worked with startups, e-commerce brands, local businesses, and international clients across multiple industries.
+        </p>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.8;margin-bottom:24px;">
+          My mission is simple: help you grow your business through premium design, strategic marketing, and intelligent automation. I focus on creating digital pathways that engage your visitors and convert them into loyal advocates. By combining technical execution with marketing strategy, I ensure that every asset I build performs at its highest potential.
+        </p>
+        
+        <div style="display:flex;gap:16px;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn-primary btn-magnetic"><i class="fas fa-paper-plane"></i> Let's Connect</a>
+          <a href="portfolio.html" class="btn btn-outline">See My Portfolio</a>
+        </div>
+      </div>
+      
+      <!-- Right Column: Profile Image Frame -->
+      <div class="hero-image-wrap" data-reveal="fade-left" style="margin:0 auto;">
+        <div class="hero-img-container" style="width:320px;height:400px;">
+          <div class="hero-img-bg" aria-hidden="true" style="background:var(--grad-primary);opacity:0.2;"></div>
+          <div class="hero-img-frame" aria-hidden="true"></div>
+          <img
+            src="assets/images/profile.png"
+            alt="Dua Rashid"
+            class="hero-img"
+            loading="lazy"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hero-img-placeholder" style="display:none;width:100%;height:100%;background:linear-gradient(135deg,#6C63FF,#8B5CF6);border-radius:30px;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-size:6rem;font-weight:900;color:#fff;letter-spacing:-2px;">DR</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="section bg-alt" aria-label="Key statistics">
+  <div class="container">
+    <div class="hero-stats" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;justify-content:center;">
+      <div class="hero-stat" style="text-align:center;">
+        <span class="hero-stat-num" style="font-size:3rem;" data-count="50" data-suffix="+">0+</span>
+        <span class="hero-stat-label">Projects Completed</span>
+      </div>
+      <div class="hero-stat" style="text-align:center;">
+        <span class="hero-stat-num" style="font-size:3rem;" data-count="40" data-suffix="+">0+</span>
+        <span class="hero-stat-label">Happy Clients</span>
+      </div>
+      <div class="hero-stat" style="text-align:center;">
+        <span class="hero-stat-num" style="font-size:3rem;" data-count="3" data-suffix="+">0+</span>
+        <span class="hero-stat-label">Years of Experience</span>
+      </div>
+      <div class="hero-stat" style="text-align:center;">
+        <span class="hero-stat-num" style="font-size:3rem;" data-count="98" data-suffix="%">0%</span>
+        <span class="hero-stat-label">Success Rate</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER TIMELINE -->
+<section class="section" aria-labelledby="timeline-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">My Journey</span>
+      <h2 class="section-title" id="timeline-heading">Work <span class="gradient-text">Experience</span></h2>
+    </div>
+    
+    <div class="timeline stagger-children">
+      <!-- Item 1 -->
+      <div class="timeline-item" data-reveal="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2026 - PRESENT</div>
+          <h3 class="timeline-title">Senior Digital Marketing Consultant</h3>
+          <div class="timeline-company">Freelance (Worldwide)</div>
+          <p class="timeline-desc">Advising businesses globally on growth marketing strategies, customer acquisition, and search engine visibility. Designing custom high-converting Shopify store setups and integrating generative AI systems to minimize operations work.</p>
+        </div>
+      </div>
+      
+      <!-- Item 2 -->
+      <div class="timeline-item" data-reveal="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2024 - 2026</div>
+          <h3 class="timeline-title">Shopify Designer &amp; Web Developer</h3>
+          <div class="timeline-company">Remote Agencies</div>
+          <p class="timeline-desc">Designed e-commerce stores using custom sections, Liquid modifications, and conversion rate optimization (CRO) methodologies. Automated inventory feeds and client communication flows utilizing Zapier and Make.com.</p>
+        </div>
+      </div>
+      
+      <!-- Item 3 -->
+      <div class="timeline-item" data-reveal="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2023 - 2024</div>
+          <h3 class="timeline-title">Digital Marketing Specialist</h3>
+          <div class="timeline-company">E-commerce Brands</div>
+          <p class="timeline-desc">Led paid media campaigns (Meta, Google Ads) resulting in consistent positive ROAS. Formulated email nurture flows on Klaviyo, segmented lists dynamically, and decreased cart abandonment rates by over 15%.</p>
+        </div>
+      </div>
+      
+      <!-- Item 4 -->
+      <div class="timeline-item" data-reveal="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2022 - 2023</div>
+          <h3 class="timeline-title">Junior Web Designer &amp; Social Media Manager</h3>
+          <div class="timeline-company">Local Businesses</div>
+          <p class="timeline-desc">Developed conversion-oriented landing pages and local SEO setups. Created consistent social media presence calendars and handled digital campaigns for growing local enterprises.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="section bg-alt" aria-labelledby="skills-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Expertise</span>
+      <h2 class="section-title" id="skills-heading">Skills &amp; <span class="gradient-text">Abilities</span></h2>
+    </div>
+    
+    <div class="skills-grid stagger-children">
+      <!-- Skill 1 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Digital Marketing</span>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="95%"></div>
+        </div>
+      </div>
+      <!-- Skill 2 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Shopify Design</span>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="92%"></div>
+        </div>
+      </div>
+      <!-- Skill 3 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Web Design (HTML/CSS/JS)</span>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="88%"></div>
+        </div>
+      </div>
+      <!-- Skill 4 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">AI &amp; Automation Tools</span>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="85%"></div>
+        </div>
+      </div>
+      <!-- Skill 5 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">SEO Optimization</span>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="90%"></div>
+        </div>
+      </div>
+      <!-- Skill 6 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Email Marketing</span>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="88%"></div>
+        </div>
+      </div>
+      <!-- Skill 7 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Social Media Marketing</span>
+          <span class="skill-pct">93%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="93%"></div>
+        </div>
+      </div>
+      <!-- Skill 8 -->
+      <div class="skill-item" data-reveal="fade-up">
+        <div class="skill-info">
+          <span class="skill-name">Brand Strategy</span>
+          <span class="skill-pct">82%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-fill" data-width="82%"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS & TECHNOLOGIES -->
+<section class="section" aria-labelledby="tools-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Tech Stack</span>
+      <h2 class="section-title" id="tools-heading">Tools &amp; <span class="gradient-text">Technologies</span></h2>
+    </div>
+    
+    <div class="tools-grid stagger-children">
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🛍️</span><span class="tool-name">Shopify</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🎨</span><span class="tool-name">Figma</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">📈</span><span class="tool-name">Google Analytics</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">📣</span><span class="tool-name">Meta Ads</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">✉️</span><span class="tool-name">Klaviyo</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">⚡</span><span class="tool-name">Make.com</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🔌</span><span class="tool-name">Zapier</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🤖</span><span class="tool-name">ChatGPT / AI</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🖼️</span><span class="tool-name">Canva</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">📝</span><span class="tool-name">WordPress</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">📧</span><span class="tool-name">Mailchimp</span></div>
+      <div class="tool-item" data-reveal="fade-up"><span class="tool-icon">🎯</span><span class="tool-name">Google Ads</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION & VISION -->
+<section class="section bg-alt" aria-labelledby="mission-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Core Values</span>
+      <h2 class="section-title" id="mission-heading">My Mission &amp; <span class="gradient-text">Vision</span></h2>
+    </div>
+    
+    <div class="mission-vision-grid stagger-children">
+      <!-- Mission -->
+      <div class="mv-card" data-reveal="fade-right">
+        <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+        <h3 class="mv-title">My Mission</h3>
+        <p class="mv-desc">To help e-commerce brands, startups, and growing enterprises establish premium digital footprints that convert traffic into revenue. I strive to eliminate operational bottlenecks using automated tech stacks, making scaling easier and more reliable for business owners globally.</p>
+      </div>
+      <!-- Vision -->
+      <div class="mv-card" data-reveal="fade-left">
+        <div class="mv-icon"><i class="fas fa-eye"></i></div>
+        <h3 class="mv-title">My Vision</h3>
+        <p class="mv-desc">To become a trusted global partner for businesses navigating the intersections of marketing, e-commerce layout, and intelligent automation. I aim to consistently implement cutting-edge layouts and workflows that redefine what brand representation and speed mean on the modern web.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="section" aria-labelledby="achieve-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Milestones</span>
+      <h2 class="section-title" id="achieve-heading">Key <span class="gradient-text">Achievements</span></h2>
+    </div>
+    
+    <div class="grid-4 stagger-children">
+      <!-- Card 1 -->
+      <div class="achievement-card" data-reveal="fade-up">
+        <span class="achievement-icon">🚀</span>
+        <h3 class="achievement-title">285% ROI</h3>
+        <p class="achievement-desc">Highest single-store conversion growth achieved for LuxeSkin Beauty.</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="achievement-card" data-reveal="fade-up" data-delay="100">
+        <span class="achievement-icon">⏱️</span>
+        <h3 class="achievement-title">30+ Hrs Saved</h3>
+        <p class="achievement-desc">Average weekly operations time saved for automation clients.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="achievement-card" data-reveal="fade-up" data-delay="200">
+        <span class="achievement-icon">💰</span>
+        <h3 class="achievement-title">$1M+ Ad Spend</h3>
+        <p class="achievement-desc">Successfully managed and optimized campaigns across social platforms.</p>
+      </div>
+      <!-- Card 4 -->
+      <div class="achievement-card" data-reveal="fade-up" data-delay="300">
+        <span class="achievement-icon">🤝</span>
+        <h3 class="achievement-title">50+ Projects</h3>
+        <p class="achievement-desc">Finished stores, audits, and marketing campaigns globally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="section bg-alt" aria-labelledby="certs-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Verification</span>
+      <h2 class="section-title" id="certs-heading">Certificates &amp; <span class="gradient-text">Credentials</span></h2>
+    </div>
+    
+    <div class="certs-grid stagger-children">
+      <!-- Cert 1 -->
+      <div class="cert-card" data-reveal="fade-up">
+        <div class="cert-icon"><i class="fab fa-shopify"></i></div>
+        <h3 class="cert-title">Shopify Product Consultant</h3>
+        <div class="cert-issuer">Shopify Academy</div>
+        <div class="cert-year">2025</div>
+      </div>
+      <!-- Cert 2 -->
+      <div class="cert-card" data-reveal="fade-up" data-delay="100">
+        <div class="cert-icon"><i class="fas fa-bullseye"></i></div>
+        <h3 class="cert-title">Meta Certified Digital Associate</h3>
+        <div class="cert-issuer">Meta Blueprint</div>
+        <div class="cert-year">2024</div>
+      </div>
+      <!-- Cert 3 -->
+      <div class="cert-card" data-reveal="fade-up" data-delay="200">
+        <div class="cert-icon"><i class="fas fa-chart-bar"></i></div>
+        <h3 class="cert-title">Advanced Google Analytics</h3>
+        <div class="cert-issuer">Google Skillshop</div>
+        <div class="cert-year">2024</div>
+      </div>
+      <!-- Cert 4 -->
+      <div class="cert-card" data-reveal="fade-up" data-delay="300">
+        <div class="cert-icon"><i class="fas fa-envelope"></i></div>
+        <h3 class="cert-title">Klaviyo Product Certified</h3>
+        <div class="cert-issuer">Klaviyo Academy</div>
+        <div class="cert-year">2025</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME DOWNLOAD CTA -->
+<section class="section" aria-labelledby="resume-heading">
+  <div class="container">
+    <div class="cta-wrap" data-reveal="scale" style="background:var(--grad-dark);border:1px solid var(--border);">
+      <span class="label" style="background:rgba(108,99,255,0.15);border-color:var(--border);color:var(--primary-light);margin-bottom:20px;display:inline-flex;">📄 Download CV</span>
+      <h2 id="resume-heading" style="color:var(--text);">Interested in My Credentials?</h2>
+      <p style="color:var(--text-muted);">Get a comprehensive overview of my technical expertise, project histories, and marketing strategies in PDF format.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-primary btn-magnetic" onclick="event.preventDefault(); showToast('📄 Resume download link coming soon!', 'success');">
+          <i class="fas fa-file-download"></i> Download Resume
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer" role="contentinfo">
+  <div class="floating-blob blob-2" style="opacity:0.05;" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0;">
+          <div class="logo-mark">DR</div>
+          <div>
+            <div class="logo-name">Dua Rashid</div>
+            <div class="logo-title">Digital Expert</div>
+          </div>
+        </a>
+        <p>Helping businesses grow through Digital Marketing, Shopify Design &amp; AI Automation. Based in Pakistan, working globally.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="#" class="social-link" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://wa.me/923707747030" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+          <li><a href="services.html#shopify">Shopify Design</a></li>
+          <li><a href="services.html#web-design">Web Design</a></li>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#seo">SEO Optimization</a></li>
+          <li><a href="services.html#email-marketing">Email Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book-a-call.html">Book a Call</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7;margin-bottom:16px;">Get weekly tips on digital marketing, Shopify &amp; AI automation.</p>
+        <form class="newsletter-form footer-newsletter" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div style="margin-top:24px;">
+          <a href="mailto:hello@duarashid.dev" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:10px;transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-envelope" style="color:var(--primary);"></i> hello@duarashid.dev
+          </a>
+          <a href="tel:+923707747030" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-phone" style="color:var(--primary);"></i> +92 370 7747030
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DUA RASHID. All Rights Reserved. Made with <span style="color:#EF4444;">♥</span> in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/923707747030?text=Hi%20Dua!%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20services."
+   id="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+
+<script>
+  // Animate skill bars when they enter viewport
+  document.addEventListener('DOMContentLoaded', () => {
+    const fills = document.querySelectorAll('.skill-fill');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const fill = entry.target;
+          fill.style.width = fill.getAttribute('data-width');
+          observer.unobserve(fill);
+        }
+      });
+    }, { threshold: 0.1 });
+    fills.forEach(fill => observer.observe(fill));
+  });
+</script>
+</body>
+</html>

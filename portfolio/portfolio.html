@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | DUA RASHID — E-Commerce, Marketing &amp; AI Automation Cases</title>
+  <meta name="description" content="View the premium work showcase of Dua Rashid, featuring high-converting Shopify designs, digital marketing campaigns, and AI automation cases." />
+  <meta name="keywords" content="Shopify Case Studies, Digital Marketing Portfolio, E-commerce Portfolio Pakistan, AI Automation Showcase" />
+  <meta name="author" content="Dua Rashid" />
+  <link rel="canonical" href="https://duarashid.dev/portfolio.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duarashid.dev/portfolio.html" />
+  <meta property="og:title" content="My Portfolio | DUA RASHID" />
+  <meta property="og:description" content="Explore real business transformations, case studies, and conversion results across multiple industries." />
+  <meta property="og:image" content="https://duarashid.dev/assets/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    /* Custom style overrides for portfolio page */
+    .filter-tabs {
+      margin-bottom: 40px;
+    }
+    
+    /* Before & After Slider styles */
+    .before-after-container {
+      max-width: 800px;
+      margin: 40px auto 0;
+    }
+    
+    .before-after {
+      position: relative;
+      width: 100%;
+      height: 450px;
+      overflow: hidden;
+      border-radius: var(--r-xl);
+      border: 1px solid var(--border-light);
+      user-select: none;
+      box-shadow: var(--shadow-lg);
+    }
+    
+    .ba-after {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, #6C63FF 0%, #00D4FF 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+    }
+    
+    .ba-before {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 50%;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      border-right: 2px solid #fff;
+      z-index: 2;
+      text-align: center;
+    }
+    
+    .ba-before-inner {
+      width: 800px; /* Equal to max width of container to avoid compression */
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    
+    .ba-handle {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 4px;
+      background: #fff;
+      z-index: 3;
+      cursor: ew-resize;
+      transform: translateX(-50%);
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+    
+    .ba-handle-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 44px;
+      height: 44px;
+      background: #fff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      border: 1px solid var(--border-light);
+    }
+
+    .ba-badge {
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--r-full);
+      padding: 6px 16px;
+      font-size: var(--fs-xs);
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 16px;
+    }
+    
+    .ba-after .ba-badge {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-logo">DR</div>
+  <p class="loader-text">Loading Experience</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Dua Rashid Home">
+        <div class="logo-mark" aria-hidden="true">DR</div>
+        <div>
+          <div class="logo-name">Dua Rashid</div>
+          <div class="logo-title">Digital Expert</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="book-a-call.html" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="portfolio.html" class="nav-link active">Portfolio</a>
+  <a href="testimonials.html" class="nav-link">Testimonials</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="book-a-call.html" class="btn btn-primary btn-lg btn-magnetic mt-6">Book a Call</a>
+</nav>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="floating-blob blob-1" aria-hidden="true"></div>
+  <div class="floating-blob blob-2" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-breadcrumb" data-reveal="fade">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Portfolio
+    </div>
+    <h1 class="display-lg" id="page-hero-title" data-reveal="fade" data-delay="100">
+      My <span class="gradient-text">Portfolio</span>
+    </h1>
+    <p class="section-subtitle" style="margin:20px auto 0;max-width:600px;" data-reveal="fade" data-delay="200">
+      Real client case studies, store launches, and marketing results that prove strategic layouts and automation scale businesses.
+    </p>
+  </div>
+</section>
+
+<!-- PORTFOLIO GRID SECTION -->
+<section class="section" aria-labelledby="grid-heading">
+  <div class="container">
+    <h2 id="grid-heading" class="hidden">Portfolio Grid</h2>
+    
+    <!-- Filter Tabs -->
+    <div class="filter-tabs" data-reveal="fade">
+      <button class="filter-tab active" data-filter="all">All</button>
+      <button class="filter-tab" data-filter="shopify">Shopify Stores</button>
+      <button class="filter-tab" data-filter="landing-page">Landing Pages</button>
+      <button class="filter-tab" data-filter="marketing">Marketing Campaigns</button>
+      <button class="filter-tab" data-filter="ai-automation">AI Automations</button>
+      <button class="filter-tab" data-filter="website">Websites</button>
+    </div>
+    
+    <!-- Portfolio Grid -->
+    <div class="portfolio-grid stagger-children">
+      <!-- Card 1 -->
+      <article class="portfolio-card" data-category="shopify" data-reveal="fade-up">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#96BF48,#5E8E3E);display:flex;align-items:center;justify-content:center;">
+          <i class="fab fa-shopify" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Shopify Store</div>
+          <h3 class="portfolio-title">LuxeSkin Beauty Store</h3>
+          <p class="portfolio-desc">Premium skincare Shopify store redesigned with high-converting layouts, custom bundles, and page-speed optimizations.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> +285% Revenue in 90 Days</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Shopify</span>
+              <span class="tag">UX Design</span>
+              <span class="tag">E-Commerce</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 LuxeSkin Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="portfolio-card" data-category="landing-page" data-reveal="fade-up" data-delay="100">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#6C63FF,#00D4FF);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-laptop-code" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Landing Page</div>
+          <h3 class="portfolio-title">TechFlow SaaS Landing</h3>
+          <p class="portfolio-desc">High-converting single product layout designed to capture product signups for a remote operations management platform.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> 42% Conversion Rate</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Web Design</span>
+              <span class="tag">CRO</span>
+              <span class="tag">Copywriting</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 TechFlow Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="portfolio-card" data-category="ai-automation" data-reveal="fade-up" data-delay="200">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#8B5CF6,#6C63FF);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-robot" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">AI Automation</div>
+          <h3 class="portfolio-title">AI Workflow Automation</h3>
+          <p class="portfolio-desc">Automatic customer onboarding, dynamic CRM updating, and AI email response loops integrated for e-commerce brands.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> 30+ Hours Saved Weekly</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Automation</span>
+              <span class="tag">AI Tools</span>
+              <span class="tag">Zapier</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 AI Workflow Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="portfolio-card" data-category="shopify" data-reveal="fade-up">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#FF6B6B,#8B5CF6);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-tshirt" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Shopify Store</div>
+          <h3 class="portfolio-title">StyleHouse Fashion Store</h3>
+          <p class="portfolio-desc">Redesign of a mobile e-commerce portal for a high-end streetwear brand. Focused on dynamic image sizing and swipe checkouts.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> +190% Mobile Sales</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Shopify</span>
+              <span class="tag">Mobile Design</span>
+              <span class="tag">CRO</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 StyleHouse Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="portfolio-card" data-category="marketing" data-reveal="fade-up" data-delay="100">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#FBBF24,#F59E0B);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-bullhorn" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Marketing Campaign</div>
+          <h3 class="portfolio-title">GrowthLabs Marketing</h3>
+          <p class="portfolio-desc">High-target Meta and Google Ad campaign structures optimized with custom copy scripts and creative media testing strategies.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> 500+ Qualified Leads</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Meta Ads</span>
+              <span class="tag">Google Ads</span>
+              <span class="tag">Retargeting</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 GrowthLabs Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="portfolio-card" data-category="website" data-reveal="fade-up" data-delay="200">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#0F172A,#1E293B);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-building" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Website</div>
+          <h3 class="portfolio-title">ZafEnterprise Corporate Site</h3>
+          <p class="portfolio-desc">A premium corporate site redesign for a global logistical consulting enterprise, featuring responsive navigation frameworks.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> -60% Bounce Rate</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Web Design</span>
+              <span class="tag">SEO</span>
+              <span class="tag">Layout</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 ZafEnterprise Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 7 -->
+      <article class="portfolio-card" data-category="shopify" data-reveal="fade-up">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#10B981,#059669);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-leaf" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Shopify Store</div>
+          <h3 class="portfolio-title">EcoStore PK Store</h3>
+          <p class="portfolio-desc">Ethical product Shopify setup focusing on clean organic navigation flows, product-sustainability messaging and local deliveries.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> +320% Organic Traffic</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Shopify</span>
+              <span class="tag">Branding</span>
+              <span class="tag">Green UX</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 EcoStore Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 8 -->
+      <article class="portfolio-card" data-category="marketing" data-reveal="fade-up" data-delay="100">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#6C63FF,#8B5CF6);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-envelope-open-text" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">Marketing Campaign</div>
+          <h3 class="portfolio-title">SaaS Email Funnel</h3>
+          <p class="portfolio-desc">Complete automation of user flow cycles from initial magnet signs, onboarding reviews, to final premium plan upsell triggers.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> 38% Email Open Rate</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">Email Flows</span>
+              <span class="tag">Klaviyo</span>
+              <span class="tag">Copywriting</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 Email Funnel Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 9 -->
+      <article class="portfolio-card" data-category="ai-automation" data-reveal="fade-up" data-delay="200">
+        <div style="overflow:hidden;position:relative;height:220px;background:linear-gradient(135deg,#00D4FF,#0099CC);display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-brain" style="font-size:4rem;color:rgba(255,255,255,0.45);"></i>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-category">AI Automation</div>
+          <h3 class="portfolio-title">MediCare AI System</h3>
+          <p class="portfolio-desc">AI-powered medical appointment system designed to route patient concerns, verify slot availability, and send confirmation texts.</p>
+          <div class="portfolio-result"><i class="fas fa-arrow-up"></i> 70% Administrative Reduction</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <div class="portfolio-tags">
+              <span class="tag">AI</span>
+              <span class="tag">Automation</span>
+              <span class="tag">NodeJS</span>
+            </div>
+            <a href="#" class="btn btn-primary btn-sm" onclick="event.preventDefault(); showToast('🔍 Medicare Case Study coming soon!', 'success');">Case Details</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE & AFTER SECTION -->
+<section class="section bg-alt" aria-labelledby="slider-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Visual Proof</span>
+      <h2 class="section-title" id="slider-heading">Design <span class="gradient-text">Transformations</span></h2>
+    </div>
+    
+    <div class="before-after-container" data-reveal="fade-up">
+      <!-- Before/After Slider Component -->
+      <div class="before-after">
+        <!-- After (Background) -->
+        <div class="ba-after">
+          <h3 style="font-family:var(--font-main);font-weight:900;font-size:2rem;margin-bottom:8px;">DUA RASHID DESIGN</h3>
+          <p style="font-size:var(--fs-sm);color:rgba(255,255,255,0.85);max-width:400px;line-height:1.7;">A premium visual layout utilizing custom animations, high-converting product sections, and a streamlined check-out experience.</p>
+          <div class="ba-badge">After Transformation</div>
+        </div>
+        <!-- Before (Foreground resizable) -->
+        <div class="ba-before">
+          <div class="ba-before-inner">
+            <h3 style="font-family:var(--font-main);font-weight:900;font-size:2rem;margin-bottom:8px;color:#94A3B8;">BASIC TEMPLATE</h3>
+            <p style="font-size:var(--fs-sm);color:var(--text-muted);max-width:400px;line-height:1.7;">A slow, generic layout structure with unoptimized product landing paths and high cart abandonment metrics.</p>
+            <div class="ba-badge">Before Redesign</div>
+          </div>
+        </div>
+        <!-- Handle -->
+        <div class="ba-handle">
+          <div class="ba-handle-btn"><i class="fas fa-arrows-alt-h"></i></div>
+        </div>
+      </div>
+      <p class="text-center" style="font-size:var(--fs-xs);color:var(--text-muted);margin-top:20px;"><i class="fas fa-info-circle"></i> Drag the handle left or right to compare the layouts.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CASE STUDY HIGHLIGHT -->
+<section class="section" aria-labelledby="featured-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Featured Story</span>
+      <h2 class="section-title" id="featured-heading">Deep Dive <span class="gradient-text">Case Study</span></h2>
+    </div>
+    
+    <div class="success-card" style="padding:48px;" data-reveal="scale">
+      <div class="success-metric" style="align-self:center;padding:24px 16px;min-width:140px;">
+        <div class="success-metric-val" style="font-size:2.8rem;">+285%</div>
+        <div class="success-metric-label" style="font-size:var(--fs-xs);font-weight:700;">REVENUE GROWTH</div>
+      </div>
+      <div>
+        <div class="tag" style="margin-bottom:16px;">Shopify E-Commerce Case Study</div>
+        <h3 style="font-family:var(--font-main);font-weight:900;font-size:var(--fs-2xl);margin-bottom:12px;line-height:1.2;">LuxeSkin Beauty — Transforming a basic template into a conversion engine</h3>
+        <p style="color:var(--text-soft);font-size:var(--fs-base);line-height:1.8;margin-bottom:16px;">
+          <strong>The Challenge:</strong> LuxeSkin possessed an amazing product line but their e-commerce storefront suffered from low mobile engagement, slow load indices, and a 0.8% average conversion rate.
+        </p>
+        <p style="color:var(--text-muted);font-size:var(--fs-sm);line-height:1.8;margin-bottom:20px;">
+          <strong>The Solution:</strong> I completely redesigned their shop architecture, establishing custom product grid configurations, implementing pre-purchase upselling scripts, and caching static resources. Additionally, I automated customer segments into specific Klaviyo onboarding flows.
+        </p>
+        
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px;border-top:1px solid var(--border-light);padding-top:20px;">
+          <div>
+            <div style="font-family:var(--font-main);font-weight:800;font-size:var(--fs-lg);color:var(--primary-light);">0.8% → 3.4%</div>
+            <div style="font-size:var(--fs-xs);color:var(--text-muted);">Conversion Rate</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-main);font-weight:800;font-size:var(--fs-lg);color:var(--accent);">94 / 100</div>
+            <div style="font-size:var(--fs-xs);color:var(--text-muted);">Mobile Speed Score</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-main);font-weight:800;font-size:var(--fs-lg);color:var(--secondary);">-45%</div>
+            <div style="font-size:var(--fs-xs);color:var(--text-muted);">Cart Abandonment</div>
+          </div>
+        </div>
+        
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <span class="tag">Shopify UX</span>
+          <span class="tag">Speed Optimization</span>
+          <span class="tag">Klaviyo Automation</span>
+          <span class="tag">Meta Ads Funnels</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-wrap" data-reveal="scale">
+      <div class="noise-overlay" aria-hidden="true"></div>
+      <span class="label" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff;margin-bottom:20px;display:inline-flex;">🚀 Scale Your Project</span>
+      <h2 id="cta-heading">Ready to Add Your Brand to My Case Studies?</h2>
+      <p>Let's design a high-converting storefront and automate your back-office systems. Let's start with a strategy call.</p>
+      <div class="cta-buttons">
+        <a href="book-a-call.html" class="btn btn-white btn-lg btn-magnetic">
+          <i class="fas fa-calendar-check"></i> Book a Free Strategy Call
+        </a>
+        <a href="contact.html" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-envelope"></i> Send a Message
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer" role="contentinfo">
+  <div class="floating-blob blob-2" style="opacity:0.05;" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0;">
+          <div class="logo-mark">DR</div>
+          <div>
+            <div class="logo-name">Dua Rashid</div>
+            <div class="logo-title">Digital Expert</div>
+          </div>
+        </a>
+        <p>Helping businesses grow through Digital Marketing, Shopify Design &amp; AI Automation. Based in Pakistan, working globally.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="#" class="social-link" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://wa.me/923707747030" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+          <li><a href="services.html#shopify">Shopify Design</a></li>
+          <li><a href="services.html#web-design">Web Design</a></li>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#seo">SEO Optimization</a></li>
+          <li><a href="services.html#email-marketing">Email Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book-a-call.html">Book a Call</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7;margin-bottom:16px;">Get weekly tips on digital marketing, Shopify &amp; AI automation.</p>
+        <form class="newsletter-form footer-newsletter" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div style="margin-top:24px;">
+          <a href="mailto:hello@duarashid.dev" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:10px;transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-envelope" style="color:var(--primary);"></i> hello@duarashid.dev
+          </a>
+          <a href="tel:+923707747030" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-phone" style="color:var(--primary);"></i> +92 370 7747030
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DUA RASHID. All Rights Reserved. Made with <span style="color:#EF4444;">♥</span> in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/923707747030?text=Hi%20Dua!%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20services."
+   id="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>

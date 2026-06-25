@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Insights | DUA RASHID — Digital Marketing, Shopify &amp; AI Tips</title>
+  <meta name="description" content="Read expert tips and insights on Digital Marketing, Shopify design, Web Design, and AI business automation from Dua Rashid." />
+  <meta name="keywords" content="Shopify Blog, Digital Marketing Insights Pakistan, E-commerce Tips, Business Automation Guides" />
+  <meta name="author" content="Dua Rashid" />
+  <link rel="canonical" href="https://duarashid.dev/blog.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duarashid.dev/blog.html" />
+  <meta property="og:title" content="Blog &amp; Insights | DUA RASHID" />
+  <meta property="og:description" content="Expert tips on Digital Marketing, Shopify, Web Design and AI Automation to help your business grow." />
+  <meta property="og:image" content="https://duarashid.dev/assets/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    /* PAGE SPECIFIC COMPONENT STYLES */
+    .blog-filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+    
+    .blog-filter-tab {
+      padding: 10px 24px;
+      border-radius: var(--r-full);
+      border: 1.5px solid var(--border-light);
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 500;
+      font-size: var(--fs-sm);
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    
+    .blog-filter-tab.active,
+    .blog-filter-tab:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(108,99,255,0.4);
+    }
+    
+    /* Tag Cloud */
+    .tag-cloud-wrap {
+      max-width: 800px;
+      margin: 48px auto 0;
+      text-align: center;
+    }
+    
+    .tag-cloud-title {
+      font-family: var(--font-main);
+      font-size: var(--fs-base);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    
+    .tag-cloud .tag {
+      padding: 8px 16px;
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    
+    .tag-cloud .tag:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-logo">DR</div>
+  <p class="loader-text">Loading Experience</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Dua Rashid Home">
+        <div class="logo-mark" aria-hidden="true">DR</div>
+        <div>
+          <div class="logo-name">Dua Rashid</div>
+          <div class="logo-title">Digital Expert</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="book-a-call.html" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="testimonials.html" class="nav-link">Testimonials</a>
+  <a href="blog.html" class="nav-link active">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="book-a-call.html" class="btn btn-primary btn-lg btn-magnetic mt-6">Book a Call</a>
+</nav>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="floating-blob blob-1" aria-hidden="true"></div>
+  <div class="floating-blob blob-2" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-breadcrumb" data-reveal="fade">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Blog
+    </div>
+    <h1 class="display-lg" id="page-hero-title" data-reveal="fade" data-delay="100">
+      Blog &amp; <span class="gradient-text">Insights</span>
+    </h1>
+    <p class="section-subtitle" style="margin:20px auto 0;max-width:600px;" data-reveal="fade" data-delay="200">
+      Expert tips on Digital Marketing, Shopify, Web Design, and AI Automation to help your business grow.
+    </p>
+  </div>
+</section>
+
+<!-- BLOG CONTAINER SECTION -->
+<section class="section" aria-label="Blog posts list">
+  <div class="container">
+    
+    <!-- Search Bar -->
+    <div class="blog-search-wrap" data-reveal="fade">
+      <input type="text" id="blog-search" placeholder="Search articles by title or keyword..." aria-label="Search blog posts" />
+      <button class="blog-search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+    </div>
+    
+    <!-- Category Filters -->
+    <div class="blog-filter-tabs" data-reveal="fade">
+      <button class="blog-filter-tab active" data-cat="all">All</button>
+      <button class="blog-filter-tab" data-cat="marketing">Digital Marketing</button>
+      <button class="blog-filter-tab" data-cat="shopify">Shopify</button>
+      <button class="blog-filter-tab" data-cat="web-design">Web Design</button>
+      <button class="blog-filter-tab" data-cat="ai">AI &amp; Automation</button>
+      <button class="blog-filter-tab" data-cat="ecommerce">E-Commerce</button>
+    </div>
+    
+    <!-- Featured Post -->
+    <article class="blog-featured" data-cat="shopify" data-reveal="scale" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+      <!-- Gradient Left Image placeholder -->
+      <div style="min-height:340px;background:linear-gradient(135deg,#6C63FF,#8B5CF6);display:flex;align-items:center;justify-content:center;color:#fff;">
+        <i class="fab fa-shopify" style="font-size:6rem;opacity:0.5;"></i>
+      </div>
+      
+      <!-- Right Body -->
+      <div class="blog-featured-body">
+        <div style="margin-bottom:12px;"><span class="tag">Shopify E-Commerce</span></div>
+        <h2 style="font-family:var(--font-main);font-weight:900;font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:14px;line-height:1.2;color:var(--text);">
+          10 Shopify Secrets That Doubled My Clients' Sales
+        </h2>
+        <p style="color:var(--text-muted);font-size:var(--fs-sm);line-height:1.8;margin-bottom:20px;">
+          Scaling an online brand requires more than just choosing a theme. Learn about custom Liquid speed adjustments, cart validation, check-out funnels, and conversion elements that double sales.
+        </p>
+        <div class="blog-card-meta" style="margin-bottom:0;">
+          <span style="font-weight:600;"><i class="fas fa-calendar-alt"></i> June 24, 2026</span>
+          <span style="font-weight:600;"><i class="fas fa-clock"></i> 8 Min Read</span>
+        </div>
+      </div>
+    </article>
+    
+    <!-- Blog Grid -->
+    <div class="grid-3 stagger-children">
+      <!-- Post 1 -->
+      <div class="blog-card-wrap" data-cat="ai">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#8B5CF6,#6C63FF);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fas fa-robot" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">AI Automation</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> June 18, 2026</span>
+              <span><i class="fas fa-clock"></i> 5 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">How AI Automation Saved My Client 30 Hours Per Week</h3>
+            <p class="blog-card-excerpt">A case walkthrough detailing the exact Make.com and Zapier setup used to automate order tracking, customer feedback routing, and spreadsheet reporting.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Post 2 -->
+      <div class="blog-card-wrap" data-cat="shopify">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#96BF48,#5E8E3E);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fab fa-shopify" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">Shopify Design</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> June 12, 2026</span>
+              <span><i class="fas fa-clock"></i> 8 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">The Ultimate Guide to Shopify Theme Customization</h3>
+            <p class="blog-card-excerpt">Understanding the Liquid theme framework, custom sections, schema definitions, and loading indices to make your Shopify store uniquely yours.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Post 3 -->
+      <div class="blog-card-wrap" data-cat="marketing">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#FF6B6B,#8B5CF6);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fas fa-bullhorn" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">Digital Marketing</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> June 05, 2026</span>
+              <span><i class="fas fa-clock"></i> 6 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">Digital Marketing Trends to Watch in 2026</h3>
+            <p class="blog-card-excerpt">Explore the shifts in Meta Ads retargeting, privacy updates, generative ad copies, and interactive visual marketing tools this year.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Post 4 -->
+      <div class="blog-card-wrap" data-cat="web-design">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#00D4FF,#0099CC);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fas fa-laptop-code" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">Web Design</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> May 29, 2026</span>
+              <span><i class="fas fa-clock"></i> 7 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">Web Design Principles That Increase Conversions</h3>
+            <p class="blog-card-excerpt">Color hierarchies, F-shaped layout reading patterns, whitespace utilization, and CTA placements that turn page skimmers into leads.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Post 5 -->
+      <div class="blog-card-wrap" data-cat="ecommerce">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#FBBF24,#F59E0B);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fas fa-chart-line" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">E-Commerce</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> May 20, 2026</span>
+              <span><i class="fas fa-clock"></i> 10 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">Building an E-commerce Brand from Zero to $100K</h3>
+            <p class="blog-card-excerpt">A step-by-step launch checklist covering niche validation, product page setup, and paid traffic funnels to kickstart e-commerce revenue.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Post 6 -->
+      <div class="blog-card-wrap" data-cat="marketing">
+        <article class="blog-card" style="cursor:pointer;" onclick="showToast('📰 Full article coming soon!', 'success');">
+          <div class="blog-card-img-wrap">
+            <div style="width:100%;aspect-ratio:16/9;background:linear-gradient(135deg,#10B981,#059669);display:flex;align-items:center;justify-content:center;color:#fff;">
+              <i class="fas fa-envelope-open-text" style="font-size:3.5rem;opacity:0.5;"></i>
+            </div>
+            <div class="blog-card-category"><span class="tag">Digital Marketing</span></div>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta">
+              <span><i class="fas fa-calendar-alt"></i> May 14, 2026</span>
+              <span><i class="fas fa-clock"></i> 4 Min Read</span>
+            </div>
+            <h3 class="blog-card-title">Why Your Email Marketing Is Failing (And How to Fix It)</h3>
+            <p class="blog-card-excerpt">Learn how to fix low open rates, write subject lines that convert, segment lists based on behaviors, and optimize templates.</p>
+            <div class="blog-card-footer">
+              <div class="blog-author">
+                <div class="blog-author-avatar">DR</div>
+                <span class="blog-author-name">Dua Rashid</span>
+              </div>
+              <span class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    
+    <!-- Tag Cloud -->
+    <div class="tag-cloud-wrap" data-reveal="fade-up">
+      <div class="tag-cloud-title">Popular Topics</div>
+      <div class="tag-cloud">
+        <span class="tag">#ShopifyDesign</span>
+        <span class="tag">#EmailMarketing</span>
+        <span class="tag">#AIAutomation</span>
+        <span class="tag">#MakeCom</span>
+        <span class="tag">#Zapier</span>
+        <span class="tag">#MetaAds</span>
+        <span class="tag">#GoogleSEO</span>
+        <span class="tag">#ConversionRates</span>
+        <span class="tag">#WebDevelopment</span>
+        <span class="tag">#Klaviyo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER SECTION -->
+<section class="section bg-alt" aria-labelledby="newsletter-heading">
+  <div class="container">
+    <div style="max-width:600px;margin:0 auto;text-align:center;" data-reveal="scale">
+      <h2 id="newsletter-heading" style="font-family:var(--font-main);font-weight:900;font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px;">
+        Subscribe to my <span class="gradient-text">Newsletter</span>
+      </h2>
+      <p style="color:var(--text-muted);font-size:var(--fs-sm);line-height:1.7;margin-bottom:32px;">
+        Get weekly actionable growth marketing advice, conversion-focused layout checklists, and time-saving AI automation tutorials sent straight to your inbox.
+      </p>
+      
+      <form class="newsletter-form" aria-label="Newsletter signup">
+        <input type="email" placeholder="Enter your email address..." required aria-label="Email address" />
+        <button type="submit" class="btn btn-primary btn-magnetic" style="border-radius:var(--r-full);padding:14px 28px;">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-wrap" data-reveal="scale">
+      <div class="noise-overlay" aria-hidden="true"></div>
+      <span class="label" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff;margin-bottom:20px;display:inline-flex;">🚀 Scale Your Project</span>
+      <h2 id="cta-heading">Ready to Scale Your E-Commerce Store?</h2>
+      <p>Let's design a high-converting store and automate your lead generation. Book your strategy call today.</p>
+      <div class="cta-buttons">
+        <a href="book-a-call.html" class="btn btn-white btn-lg btn-magnetic">
+          <i class="fas fa-calendar-check"></i> Book a Free Strategy Call
+        </a>
+        <a href="contact.html" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-envelope"></i> Send a Message
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer" role="contentinfo">
+  <div class="floating-blob blob-2" style="opacity:0.05;" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0;">
+          <div class="logo-mark">DR</div>
+          <div>
+            <div class="logo-name">Dua Rashid</div>
+            <div class="logo-title">Digital Expert</div>
+          </div>
+        </a>
+        <p>Helping businesses grow through Digital Marketing, Shopify Design &amp; AI Automation. Based in Pakistan, working globally.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="#" class="social-link" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://wa.me/923707747030" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+          <li><a href="services.html#shopify">Shopify Design</a></li>
+          <li><a href="services.html#web-design">Web Design</a></li>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#seo">SEO Optimization</a></li>
+          <li><a href="services.html#email-marketing">Email Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book-a-call.html">Book a Call</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7;margin-bottom:16px;">Get weekly tips on digital marketing, Shopify &amp; AI automation.</p>
+        <form class="newsletter-form footer-newsletter" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div style="margin-top:24px;">
+          <a href="mailto:hello@duarashid.dev" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:10px;transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-envelope" style="color:var(--primary);"></i> hello@duarashid.dev
+          </a>
+          <a href="tel:+923707747030" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-phone" style="color:var(--primary);"></i> +92 370 7747030
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DUA RASHID. All Rights Reserved. Made with <span style="color:#EF4444;">♥</span> in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/923707747030?text=Hi%20Dua!%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20services."
+   id="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>

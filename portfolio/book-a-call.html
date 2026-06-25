@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Call | DUA RASHID — E-Commerce &amp; Marketing Consultation</title>
+  <meta name="description" content="Schedule a free 15-minute scaling strategy call with Dua Rashid to discuss Shopify design, custom integrations, or marketing campaign setups." />
+  <meta name="keywords" content="Book E-Commerce Consultation, Digital Marketing Strategy Call, Shopify Expert Booking" />
+  <meta name="author" content="Dua Rashid" />
+  <link rel="canonical" href="https://duarashid.dev/book-a-call.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duarashid.dev/book-a-call.html" />
+  <meta property="og:title" content="Book a Strategy Call | DUA RASHID" />
+  <meta property="og:description" content="Schedule a free 15-minute consultation to discuss your business scaling options." />
+  <meta property="og:image" content="https://duarashid.dev/assets/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    /* PAGE SPECIFIC COMPONENT STYLES */
+    .calendar-mock {
+      background: var(--bg-3);
+      border: 1px solid var(--border-light);
+      border-radius: var(--r-lg);
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    
+    .calendar-mock-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    .calendar-mock-title {
+      font-family: var(--font-main);
+      font-weight: 700;
+      font-size: var(--fs-base);
+    }
+    
+    .calendar-mock-days {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      text-align: center;
+      margin-bottom: 12px;
+    }
+    
+    .calendar-mock-day-lbl {
+      font-size: var(--fs-xs);
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    
+    .calendar-mock-dates {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+    }
+    
+    .calendar-mock-date {
+      padding: 10px 0;
+      font-size: var(--fs-sm);
+      font-weight: 600;
+      border-radius: var(--r-sm);
+      cursor: pointer;
+      transition: all var(--t-fast);
+    }
+    
+    .calendar-mock-date:hover:not(.empty):not(.disabled) {
+      background: rgba(108,99,255,0.15);
+      color: var(--primary-light);
+    }
+    
+    .calendar-mock-date.active-day {
+      background: var(--primary);
+      color: #fff;
+    }
+    
+    .calendar-mock-date.disabled {
+      color: rgba(255,255,255,0.15);
+      cursor: not-allowed;
+    }
+    
+    .calendar-mock-date.empty {
+      cursor: default;
+    }
+    
+    .slot-title {
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      color: var(--text-soft);
+      margin-bottom: 12px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-logo">DR</div>
+  <p class="loader-text">Loading Experience</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Dua Rashid Home">
+        <div class="logo-mark" aria-hidden="true">DR</div>
+        <div>
+          <div class="logo-name">Dua Rashid</div>
+          <div class="logo-title">Digital Expert</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="book-a-call.html" class="btn btn-primary btn-sm nav-cta active">Book a Call</a>
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="services.html" class="nav-link">Services</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="testimonials.html" class="nav-link">Testimonials</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="book-a-call.html" class="btn btn-primary btn-lg btn-magnetic mt-6">Book a Call</a>
+</nav>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="floating-blob blob-1" aria-hidden="true"></div>
+  <div class="floating-blob blob-2" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-breadcrumb" data-reveal="fade">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Consultation
+    </div>
+    <h1 class="display-lg" id="page-hero-title" data-reveal="fade" data-delay="100">
+      Book a <span class="gradient-text">Strategy Call</span>
+    </h1>
+    <p class="section-subtitle" style="margin:20px auto 0;max-width:600px;" data-reveal="fade" data-delay="200">
+      Select a time slot below to schedule a free 15-minute video call. Let's explore scaling opportunities for your brand.
+    </p>
+  </div>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="section" aria-labelledby="booking-heading">
+  <div class="container">
+    <h2 id="booking-heading" class="hidden">Schedule slot</h2>
+    
+    <div class="contact-form-card" style="max-width:900px;margin:0 auto;" data-reveal="fade-up">
+      
+      <!-- Booking Form -->
+      <form id="booking-form" novalidate>
+        <div class="booking-grid">
+          
+          <!-- Left side: Calendar Mock -->
+          <div>
+            <span class="slot-title"><i class="fas fa-calendar-alt"></i> 1. Select Date (June 2026)</span>
+            
+            <div class="calendar-mock">
+              <div class="calendar-mock-header">
+                <span class="calendar-mock-title">June 2026</span>
+                <div style="display:flex;gap:12px;">
+                  <button type="button" aria-label="Previous month" style="color:var(--text-muted);"><i class="fas fa-chevron-left"></i></button>
+                  <button type="button" aria-label="Next month" style="color:var(--text-muted);"><i class="fas fa-chevron-right"></i></button>
+                </div>
+              </div>
+              
+              <!-- Week labels -->
+              <div class="calendar-mock-days">
+                <div class="calendar-mock-day-lbl">Mo</div>
+                <div class="calendar-mock-day-lbl">Tu</div>
+                <div class="calendar-mock-day-lbl">We</div>
+                <div class="calendar-mock-day-lbl">Th</div>
+                <div class="calendar-mock-day-lbl">Fr</div>
+                <div class="calendar-mock-day-lbl">Sa</div>
+                <div class="calendar-mock-day-lbl">Su</div>
+              </div>
+              
+              <!-- Days grid -->
+              <div class="calendar-mock-dates">
+                <div class="calendar-mock-date empty"></div>
+                <div class="calendar-mock-date empty"></div>
+                <div class="calendar-mock-date empty"></div>
+                <div class="calendar-mock-date empty"></div>
+                <div class="calendar-mock-date disabled">1</div>
+                <div class="calendar-mock-date disabled">2</div>
+                <div class="calendar-mock-date disabled">3</div>
+                
+                <div class="calendar-mock-date disabled">4</div>
+                <div class="calendar-mock-date disabled">5</div>
+                <div class="calendar-mock-date disabled">6</div>
+                <div class="calendar-mock-date disabled">7</div>
+                <div class="calendar-mock-date disabled">8</div>
+                <div class="calendar-mock-date disabled">9</div>
+                <div class="calendar-mock-date disabled">10</div>
+                
+                <div class="calendar-mock-date disabled">11</div>
+                <div class="calendar-mock-date disabled">12</div>
+                <div class="calendar-mock-date disabled">13</div>
+                <div class="calendar-mock-date disabled">14</div>
+                <div class="calendar-mock-date disabled">15</div>
+                <div class="calendar-mock-date disabled">16</div>
+                <div class="calendar-mock-date disabled">17</div>
+                
+                <div class="calendar-mock-date disabled">18</div>
+                <div class="calendar-mock-date disabled">19</div>
+                <div class="calendar-mock-date disabled">20</div>
+                <div class="calendar-mock-date disabled">21</div>
+                <div class="calendar-mock-date disabled">22</div>
+                <div class="calendar-mock-date disabled">23</div>
+                <div class="calendar-mock-date active-day">24</div>
+                
+                <div class="calendar-mock-date">25</div>
+                <div class="calendar-mock-date">26</div>
+                <div class="calendar-mock-date">27</div>
+                <div class="calendar-mock-date">28</div>
+                <div class="calendar-mock-date">29</div>
+                <div class="calendar-mock-date">30</div>
+                <div class="calendar-mock-date empty"></div>
+              </div>
+            </div>
+            
+            <span class="slot-title"><i class="fas fa-clock"></i> 2. Select Time (Pakistan Time)</span>
+            <div class="time-slots">
+              <div class="time-slot" data-time="09:00 AM">09:00 AM</div>
+              <div class="time-slot" data-time="11:30 AM">11:30 AM</div>
+              <div class="time-slot" data-time="02:00 PM">02:00 PM</div>
+              <div class="time-slot selected" data-time="04:30 PM">04:30 PM</div>
+              <div class="time-slot" data-time="06:00 PM">06:00 PM</div>
+              <div class="time-slot disabled" data-time="08:00 PM">08:00 PM</div>
+            </div>
+          </div>
+          
+          <!-- Right side: Form Details -->
+          <div style="display:flex;flex-direction:column;justify-content:space-between;">
+            <div>
+              <span class="slot-title"><i class="fas fa-user-edit"></i> 3. Your Details</span>
+              
+              <div class="form-group">
+                <label for="book-name">Full Name *</label>
+                <input type="text" id="book-name" class="form-control" placeholder="John Doe" required />
+                <span class="form-error">Name is required</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="book-email">Email Address *</label>
+                <input type="email" id="book-email" class="form-control" placeholder="john@example.com" required />
+                <span class="form-error">Valid email is required</span>
+              </div>
+              
+              <div class="form-group">
+                <label for="book-website">Website URL</label>
+                <input type="url" id="book-website" class="form-control" placeholder="https://example.com" />
+              </div>
+              
+              <div class="form-group">
+                <label for="book-message">Goal of this call *</label>
+                <textarea id="book-message" class="form-control" style="min-height:100px;" placeholder="What bottlenecks or features would you like to discuss on this strategy call?" required></textarea>
+                <span class="form-error">Goal details are required</span>
+              </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary btn-lg btn-magnetic w-full mt-4">
+              <i class="fas fa-calendar-check"></i> Book Consultation
+            </button>
+          </div>
+          
+        </div>
+      </form>
+      
+      <!-- Booking Confirmation success state -->
+      <div id="booking-confirmation" style="display:none;text-align:center;padding:60px 40px;">
+        <i class="fas fa-check-circle" style="font-size:5rem;color:#10B981;margin-bottom:24px;display:block;"></i>
+        <h3 style="font-family:var(--font-main);font-weight:900;font-size:2rem;margin-bottom:12px;color:var(--text);">Call Confirmed!</h3>
+        <p style="color:var(--text-muted);font-size:var(--fs-sm);line-height:1.8;max-width:500px;margin:0 auto 24px;">
+          Your strategy call has been scheduled successfully. An invitation with the Google Meet link has been sent to your email. I look forward to speaking with you!
+        </p>
+        <div style="background:var(--bg-3);border:1px solid var(--border-light);border-radius:var(--r-md);padding:18px;max-width:320px;margin:0 auto;display:flex;align-items:center;gap:16px;">
+          <div style="font-size:2rem;color:var(--primary);"><i class="fas fa-calendar-alt"></i></div>
+          <div style="text-align:left;">
+            <div style="font-weight:700;font-size:var(--fs-sm);">June 24, 2026</div>
+            <div style="font-size:var(--fs-xs);color:var(--text-muted);">04:30 PM (Pakistan Standard Time)</div>
+          </div>
+        </div>
+        <a href="index.html" class="btn btn-outline btn-sm mt-8">Return Home</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer" role="contentinfo">
+  <div class="floating-blob blob-2" style="opacity:0.05;" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0;">
+          <div class="logo-mark">DR</div>
+          <div>
+            <div class="logo-name">Dua Rashid</div>
+            <div class="logo-title">Digital Expert</div>
+          </div>
+        </a>
+        <p>Helping businesses grow through Digital Marketing, Shopify Design &amp; AI Automation. Based in Pakistan, working globally.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="#" class="social-link" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://wa.me/923707747030" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+          <li><a href="services.html#shopify">Shopify Design</a></li>
+          <li><a href="services.html#web-design">Web Design</a></li>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#seo">SEO Optimization</a></li>
+          <li><a href="services.html#email-marketing">Email Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book-a-call.html">Book a Call</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7;margin-bottom:16px;">Get weekly tips on digital marketing, Shopify &amp; AI automation.</p>
+        <form class="newsletter-form footer-newsletter" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div style="margin-top:24px;">
+          <a href="mailto:hello@duarashid.dev" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:10px;transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-envelope" style="color:var(--primary);"></i> hello@duarashid.dev
+          </a>
+          <a href="tel:+923707747030" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-phone" style="color:var(--primary);"></i> +92 370 7747030
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DUA RASHID. All Rights Reserved. Made with <span style="color:#EF4444;">♥</span> in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/923707747030?text=Hi%20Dua!%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20services."
+   id="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+
+<script>
+  // Simple calendar day selector animation
+  document.addEventListener('DOMContentLoaded', () => {
+    const dates = document.querySelectorAll('.calendar-mock-date:not(.empty):not(.disabled)');
+    dates.forEach(d => {
+      d.addEventListener('click', () => {
+        dates.forEach(x => x.classList.remove('active-day'));
+        d.classList.add('active-day');
+      });
+    });
+  });
+</script>
+</body>
+</html>

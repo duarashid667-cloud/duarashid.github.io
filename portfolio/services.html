@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | DUA RASHID — E-Commerce, Marketing &amp; AI Automation</title>
+  <meta name="description" content="Explore the premium digital services offered by Dua Rashid, including Digital Marketing, Shopify Design, AI Automation, Web Design, and SEO." />
+  <meta name="keywords" content="Shopify Design Services, Digital Marketing Consultant, AI Automation Specialist, Web Design Freelancer" />
+  <meta name="author" content="Dua Rashid" />
+  <link rel="canonical" href="https://duarashid.dev/services.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://duarashid.dev/services.html" />
+  <meta property="og:title" content="Services | DUA RASHID — E-Commerce, Marketing &amp; AI Automation" />
+  <meta property="og:description" content="Premium digital services designed to help your business attract more customers, increase conversions, and scale sustainably." />
+  <meta property="og:image" content="https://duarashid.dev/assets/og-image.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/components.css" />
+
+  <style>
+    /* PAGE SPECIFIC COMPONENT STYLES */
+    .services-grid-12 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+    }
+    
+    @media (max-width: 1024px) {
+      .services-grid-12 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .services-grid-12 {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    /* Deliverables badging inside cards */
+    .service-full-body ul {
+      margin-bottom: 24px;
+    }
+    
+    .service-full-body ul li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: var(--fs-sm);
+      color: var(--text-soft);
+      margin-bottom: 8px;
+    }
+    
+    .service-full-body ul li::before {
+      content: '✓';
+      color: var(--primary-light);
+      font-weight: 900;
+      font-size: var(--fs-sm);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="loader-logo">DR</div>
+  <p class="loader-text">Loading Experience</p>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div id="scroll-progress" aria-hidden="true"></div>
+
+<!-- ░░ CUSTOM CURSOR ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ NAVBAR ░░ -->
+<header class="navbar" role="banner">
+  <div class="container">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Dua Rashid Home">
+        <div class="logo-mark" aria-hidden="true">DR</div>
+        <div>
+          <div class="logo-name">Dua Rashid</div>
+          <div class="logo-title">Digital Expert</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link active">Services</a></li>
+        <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+        <li><a href="blog.html" class="nav-link">Blog</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <a href="book-a-call.html" class="btn btn-primary btn-sm nav-cta">Book a Call</a>
+        <button class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="services.html" class="nav-link active">Services</a>
+  <a href="portfolio.html" class="nav-link">Portfolio</a>
+  <a href="testimonials.html" class="nav-link">Testimonials</a>
+  <a href="blog.html" class="nav-link">Blog</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+  <a href="book-a-call.html" class="btn btn-primary btn-lg btn-magnetic mt-6">Book a Call</a>
+</nav>
+
+<main id="main-content">
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-labelledby="page-hero-title">
+  <div class="floating-blob blob-1" aria-hidden="true"></div>
+  <div class="floating-blob blob-2" aria-hidden="true"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="container">
+    <div class="page-hero-breadcrumb" data-reveal="fade">
+      <a href="index.html">Home</a> <i class="fas fa-chevron-right" style="font-size:0.6rem;"></i> Services
+    </div>
+    <h1 class="display-lg" id="page-hero-title" data-reveal="fade" data-delay="100">
+      My <span class="gradient-text">Services</span>
+    </h1>
+    <p class="section-subtitle" style="margin:20px auto 0;max-width:600px;" data-reveal="fade" data-delay="200">
+      Premium digital services designed to help your business attract more customers, increase conversions, and scale sustainably.
+    </p>
+  </div>
+</section>
+
+<!-- WORK PROCESS -->
+<section class="section" aria-labelledby="process-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">How I Work</span>
+      <h2 class="section-title" id="process-heading">The Scaling <span class="gradient-text">Process</span></h2>
+    </div>
+    
+    <div class="process-steps stagger-children">
+      <!-- Step 1 -->
+      <div class="process-step" data-reveal="fade-up">
+        <div class="process-num">01</div>
+        <h3 class="process-title">Discovery</h3>
+        <p class="process-desc">Deep diving into your current business bottlenecks, target audiencing, and scaling goals.</p>
+      </div>
+      <!-- Step 2 -->
+      <div class="process-step" data-reveal="fade-up" data-delay="100">
+        <div class="process-num">02</div>
+        <h3 class="process-title">Strategy</h3>
+        <p class="process-desc">Mapping out custom user flows, campaign structures, design grids, and API connections.</p>
+      </div>
+      <!-- Step 3 -->
+      <div class="process-step" data-reveal="fade-up" data-delay="200">
+        <div class="process-num">03</div>
+        <h3 class="process-title">Execution</h3>
+        <p class="process-desc">Creating the high-converting Shopify store, coding unique sections, or launching Google/Meta campaigns.</p>
+      </div>
+      <!-- Step 4 -->
+      <div class="process-step" data-reveal="fade-up" data-delay="300">
+        <div class="process-num">04</div>
+        <h3 class="process-title">Launch</h3>
+        <p class="process-desc">Integrating automation flows, validating site performance, and going live with monitoring tools.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section class="section bg-alt" aria-label="Services grid">
+  <div class="container">
+    <div class="services-grid-12 stagger-children">
+      <!-- Service 1 -->
+      <article class="service-full-card" id="digital-marketing" data-reveal="fade-up">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-bullseye"></i></div>
+          <h3 class="service-full-title">Digital Marketing</h3>
+          <div class="service-full-tagline">Data-driven strategies that increase traffic, leads &amp; sales</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Transform your online presence with custom digital marketing strategies. I focus on high-impact channels to generate consistent client flow, improve lead acquisition, and scale revenue.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>SEO-optimized content framework</li>
+            <li>High-ROAS Paid advertising campaigns</li>
+            <li>Conversion rate optimization (CRO)</li>
+            <li>Monthly analytics &amp; performance reporting</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Strategy Doc</span>
+            <span class="tag">Campaign Setup</span>
+            <span class="tag">Monthly Reports</span>
+            <span class="tag">Analytics Dashboard</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $500/mo</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 2 -->
+      <article class="service-full-card" id="shopify" data-reveal="fade-up" data-delay="100">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fab fa-shopify"></i></div>
+          <h3 class="service-full-title">Shopify Store Design</h3>
+          <div class="service-full-tagline">Beautiful conversion-focused stores built for growth</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Get a premium Shopify store tailored to your brand. From visual layout to app installations, I create smooth user journeys designed to minimize bounce rates and maximize checkout values.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Custom premium Shopify theme</li>
+            <li>Fully mobile-optimized UX layout</li>
+            <li>High-converting product page structure</li>
+            <li>Conversion-boosting app integrations</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Full Store Design</span>
+            <span class="tag">Theme Customization</span>
+            <span class="tag">App Setup</span>
+            <span class="tag">Admin Training</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $800</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 3 -->
+      <article class="service-full-card" id="shopify-dev" data-reveal="fade-up" data-delay="200">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-code"></i></div>
+          <h3 class="service-full-title">Shopify Development</h3>
+          <div class="service-full-tagline">Custom Shopify development beyond themes</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Need unique sections, API linkages, or customized layouts? I write clean Liquid and JavaScript to extend Shopify beyond standard limits, optimizing store performance and functionality.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Tailored custom sections &amp; layouts</li>
+            <li>Shopify API &amp; webhook integrations</li>
+            <li>Store page speed optimization</li>
+            <li>Liquid structural modifications</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Custom Code</span>
+            <span class="tag">Feature Development</span>
+            <span class="tag">Bug Fixes</span>
+            <span class="tag">Speed Optimization Report</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $600</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 4 -->
+      <article class="service-full-card" id="landing-page" data-reveal="fade-up">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-file-alt"></i></div>
+          <h3 class="service-full-title">Landing Page Design</h3>
+          <div class="service-full-tagline">High-converting landing pages that turn visitors into buyers</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Promoting a specific product, event, or lead magnet? I build standalone landing pages optimized with compelling copywriting, fast load speeds, and single-focus call-to-actions.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Conversion-optimized layout blueprints</li>
+            <li>Compelling, persuasive copywriting</li>
+            <li>A/B test ready structures</li>
+            <li>Fast loading for lower dropoff</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Landing Page Design</span>
+            <span class="tag">Copywriting</span>
+            <span class="tag">Analytics Setup</span>
+            <span class="tag">Mobile Version</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $400</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 5 -->
+      <article class="service-full-card" id="web-design" data-reveal="fade-up" data-delay="100">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3 class="service-full-title">Web Design</h3>
+          <div class="service-full-tagline">Modern websites designed to attract &amp; convert visitors</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Establish authority with a modern, responsive website. I design clean layouts optimized for both desktop and mobile viewports, integrated with intuitive CMS features.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Custom visual branding architecture</li>
+            <li>SEO-friendly heading hierarchies</li>
+            <li>Smooth performance indices</li>
+            <li>Intuitive CMS admin setup</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Full Website Design</span>
+            <span class="tag">Responsive Layout</span>
+            <span class="tag">SEO Setup</span>
+            <span class="tag">Content Upload</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $700</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 6 -->
+      <article class="service-full-card" id="website-redesign" data-reveal="fade-up" data-delay="200">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-sync-alt"></i></div>
+          <h3 class="service-full-title">Website Redesign</h3>
+          <div class="service-full-tagline">Transform your outdated website into a conversion machine</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Is your current site underperforming? I redesign outdated architectures to match modern layouts, improve loading speeds, update navigation models, and increase conversion ratios.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Complete layout modernization</li>
+            <li>Significantly improved UX flows</li>
+            <li>Enhanced site loading metrics</li>
+            <li>Refreshed branding presentation</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">New Design</span>
+            <span class="tag">Performance Audit</span>
+            <span class="tag">Content Migration</span>
+            <span class="tag">Launch Support</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $500</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 7 -->
+      <article class="service-full-card" id="ai-automation" data-reveal="fade-up">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-robot"></i></div>
+          <h3 class="service-full-title">AI Automation</h3>
+          <div class="service-full-tagline">Smart automation systems that save time &amp; increase efficiency</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Stop spending hours on manual operations. I build smart automation scripts and API integrations using Zapier, Make.com, and LLM hooks to automate emails, onboarding, and updates.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Complex workflow automations</li>
+            <li>LLM-powered message processing</li>
+            <li>Business process optimization maps</li>
+            <li>24/7 automated background activities</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Automation Setup</span>
+            <span class="tag">Workflow Diagrams</span>
+            <span class="tag">Training</span>
+            <span class="tag">Documentation</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $600</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 8 -->
+      <article class="service-full-card" id="email-marketing" data-reveal="fade-up" data-delay="100">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <h3 class="service-full-title">Email Marketing</h3>
+          <div class="service-full-tagline">Automated email campaigns that nurture leads &amp; drive repeat sales</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Maximize customer lifetime value with automated campaigns. I construct lead-nurturing newsletters, post-purchase follow-ups, and cart-abandonment triggers that drive sales automatically.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Lead-generating email sequence design</li>
+            <li>Advanced customer list segmentation</li>
+            <li>Klaviyo / Mailchimp automation flows</li>
+            <li>Open &amp; click rate optimizations</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Email Templates</span>
+            <span class="tag">Automation Setup</span>
+            <span class="tag">Copywriting</span>
+            <span class="tag">Analytics Integration</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $300/mo</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 9 -->
+      <article class="service-full-card" id="seo" data-reveal="fade-up" data-delay="200">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-search"></i></div>
+          <h3 class="service-full-title">SEO Optimization</h3>
+          <div class="service-full-tagline">Rank higher on Google and drive organic traffic to your business</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Get found by buyers actively searching for your solutions. I resolve indexing errors, optimize keyword densities, audit link health, and establish content blueprints to drive organic flow.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Comprehensive keyword map strategy</li>
+            <li>On-page title and structural optimization</li>
+            <li>Technical SEO crawler diagnostics</li>
+            <li>High-quality backlink blueprints</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">SEO Audit</span>
+            <span class="tag">Keyword Map</span>
+            <span class="tag">On-page Fixes</span>
+            <span class="tag">Monthly Report</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $400/mo</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 10 -->
+      <article class="service-full-card" id="social-media" data-reveal="fade-up">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-share-alt"></i></div>
+          <h3 class="service-full-title">Social Media Marketing</h3>
+          <div class="service-full-tagline">Grow your brand presence and engage your target audience</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Position your brand as an industry leader. I outline content strategies, design engaging visuals, and run paid target campaigns on Instagram, Facebook, and LinkedIn.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Strategic content calendar setup</li>
+            <li>Platform management &amp; scheduling</li>
+            <li>Optimized paid media target maps</li>
+            <li>Dynamic community engagement</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Content Calendar</span>
+            <span class="tag">Post Graphics</span>
+            <span class="tag">Ad Campaign Mapping</span>
+            <span class="tag">Monthly Analytics</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $350/mo</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 11 -->
+      <article class="service-full-card" id="sales-funnel" data-reveal="fade-up" data-delay="100">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-funnel-dollar"></i></div>
+          <h3 class="service-full-title">Sales Funnel Creation</h3>
+          <div class="service-full-tagline">End-to-end sales funnels that automate your customer journey</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Guide prospects from initial awareness to checkout. I design complete multi-stage funnels incorporating lead capturing, validation, upselling, and email nurturing flows.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Multi-tier customer journey layout</li>
+            <li>Optimized lead capture methodologies</li>
+            <li>Pre and post-checkout upsell triggers</li>
+            <li>Complete analytics flow tracking</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Full Funnel Design</span>
+            <span class="tag">Email Flow Setup</span>
+            <span class="tag">Landing Pages</span>
+            <span class="tag">Tracking Integrations</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $900</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+
+      <!-- Service 12 -->
+      <article class="service-full-card" id="brand-strategy" data-reveal="fade-up" data-delay="200">
+        <div class="service-full-header">
+          <div class="service-full-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3 class="service-full-title">Brand Strategy</h3>
+          <div class="service-full-tagline">Build a brand that people love, trust and remember</div>
+        </div>
+        <div class="service-full-body">
+          <div class="service-meta-label">Overview</div>
+          <p>Define your market positioning and visual rules. I formulate brand architectures, color theories, voice guidelines, and visual messaging maps that command premium prices.</p>
+          <div class="service-meta-label">Key Benefits</div>
+          <ul>
+            <li>Identifiable visual identity patterns</li>
+            <li>Consistent brand voice parameters</li>
+            <li>Strategic market positioning maps</li>
+            <li>Clear brand representation rules</li>
+          </ul>
+          <div class="service-meta-label">What's Included</div>
+          <div class="deliverables-list">
+            <span class="tag">Brand Guidelines Book</span>
+            <span class="tag">Logo System Concepts</span>
+            <span class="tag">Color Palette Schema</span>
+            <span class="tag">Typography System</span>
+          </div>
+          <div class="price-tag"><i class="fas fa-tags"></i> Starting from $500</div>
+          <a href="contact.html" class="btn btn-primary btn-sm w-full mt-4">Inquire Service</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="section" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="section-header" data-reveal="fade">
+      <span class="label">Common Queries</span>
+      <h2 class="section-title" id="faq-heading">Frequently Asked <span class="gradient-text">Questions</span></h2>
+    </div>
+    
+    <div style="max-width:800px;margin:40px auto 0;display:flex;flex-direction:column;gap:16px;">
+      <!-- FAQ 1 -->
+      <div class="faq-item" data-reveal="fade-up">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">What is your typical project timeline?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Most projects (like landing page design or basic automation) take 1 to 2 weeks. Comprehensive projects, such as a full custom Shopify store design or end-to-end sales funnels, take 3 to 4 weeks. I always establish clear milestones so you know what to expect.
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ 2 -->
+      <div class="faq-item" data-reveal="fade-up" data-delay="50">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">Do you work with international clients?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, the majority of my clients are located in the US, Europe, and the Middle East. I work fully remotely, and I adapt to your time zones to make sure our communications and reviews run smoothly.
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ 3 -->
+      <div class="faq-item" data-reveal="fade-up" data-delay="100">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">Can I combine multiple services?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Absolutely! Many clients choose to bundle Shopify store design with digital marketing campaigns and email automations. Bundling services offers a more cohesive strategy and usually comes with a package discount.
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ 4 -->
+      <div class="faq-item" data-reveal="fade-up" data-delay="150">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">What payment structures do you support?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            For project-based work, I typically request a 50% deposit to secure your booking, with the remaining 50% paid upon launch. For recurring services, like monthly digital marketing or SEO consultation, I use monthly retainers.
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ 5 -->
+      <div class="faq-item" data-reveal="fade-up" data-delay="200">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">Do you offer store maintenance and support post-launch?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            Yes, I offer 30 days of free support after every store launch to fix any minor issues. If you need ongoing maintenance, speed optimization checkups, or regular product updates, we can set up a custom monthly support contract.
+          </div>
+        </div>
+      </div>
+      
+      <!-- FAQ 6 -->
+      <div class="faq-item" data-reveal="fade-up" data-delay="250">
+        <button class="faq-trigger" aria-expanded="false">
+          <span class="faq-icon"><i class="fas fa-plus"></i></span>
+          <span style="font-weight:700;font-size:var(--fs-base);">How do we start working together?</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            The easiest way is to click "Book a Call" or "Inquire Service" and fill out the form. We'll set up a quick 15-minute strategy call to align on your goals, after which I'll provide a detailed scope proposal.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="cta-wrap" data-reveal="scale">
+      <div class="noise-overlay" aria-hidden="true"></div>
+      <span class="label" style="background:rgba(255,255,255,0.15);border-color:rgba(255,255,255,0.3);color:#fff;margin-bottom:20px;display:inline-flex;">🚀 Scale Your Business</span>
+      <h2 id="cta-heading">Ready to Grow Your Brand?</h2>
+      <p>Let's design high-converting e-commerce experiences and establish data-driven acquisition engines. Book a call now.</p>
+      <div class="cta-buttons">
+        <a href="book-a-call.html" class="btn btn-white btn-lg btn-magnetic">
+          <i class="fas fa-calendar-check"></i> Book a Free Strategy Call
+        </a>
+        <a href="contact.html" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-envelope"></i> Send a Message
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer" role="contentinfo">
+  <div class="floating-blob blob-2" style="opacity:0.05;" aria-hidden="true"></div>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" style="display:inline-flex;margin-bottom:0;">
+          <div class="logo-mark">DR</div>
+          <div>
+            <div class="logo-name">Dua Rashid</div>
+            <div class="logo-title">Digital Expert</div>
+          </div>
+        </a>
+        <p>Helping businesses grow through Digital Marketing, Shopify Design &amp; AI Automation. Based in Pakistan, working globally.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          <a href="#" class="social-link" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+          <a href="https://wa.me/923707747030" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#digital-marketing">Digital Marketing</a></li>
+          <li><a href="services.html#shopify">Shopify Design</a></li>
+          <li><a href="services.html#web-design">Web Design</a></li>
+          <li><a href="services.html#ai-automation">AI Automation</a></li>
+          <li><a href="services.html#seo">SEO Optimization</a></li>
+          <li><a href="services.html#email-marketing">Email Marketing</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="book-a-call.html">Book a Call</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7;margin-bottom:16px;">Get weekly tips on digital marketing, Shopify &amp; AI automation.</p>
+        <form class="newsletter-form footer-newsletter" aria-label="Newsletter signup">
+          <input type="email" placeholder="Your email" required aria-label="Email address" />
+          <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+        </form>
+        <div style="margin-top:24px;">
+          <a href="mailto:hello@duarashid.dev" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);margin-bottom:10px;transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-envelope" style="color:var(--primary);"></i> hello@duarashid.dev
+          </a>
+          <a href="tel:+923707747030" style="display:flex;align-items:center;gap:10px;font-size:var(--fs-sm);color:var(--text-muted);transition:color 0.2s;" onmouseover="this.style.color='var(--primary)'" onmouseout="this.style.color='var(--text-muted)'">
+            <i class="fas fa-phone" style="color:var(--primary);"></i> +92 370 7747030
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 DUA RASHID. All Rights Reserved. Made with <span style="color:#EF4444;">♥</span> in Pakistan.</p>
+      <div class="footer-bottom-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/923707747030?text=Hi%20Dua!%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20services."
+   id="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="back-to-top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>
